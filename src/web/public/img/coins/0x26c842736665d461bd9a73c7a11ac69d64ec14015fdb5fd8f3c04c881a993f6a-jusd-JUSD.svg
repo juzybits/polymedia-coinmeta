@@ -1,0 +1,74 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Define the rainbow gradient -->
+  <defs>
+    <linearGradient id="rainbowGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ff0000;stop-opacity:1" />
+      <stop offset="16.67%" style="stop-color:#ff8800;stop-opacity:1" />
+      <stop offset="33.33%" style="stop-color:#ffff00;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#00ff00;stop-opacity:1" />
+      <stop offset="66.67%" style="stop-color:#0088ff;stop-opacity:1" />
+      <stop offset="83.33%" style="stop-color:#4400ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff00ff;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated rotating rainbow gradient -->
+    <radialGradient id="animatedRainbow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ff0000;stop-opacity:1">
+        <animateColor attributeName="stop-color" 
+          values="#ff0000;#ff8800;#ffff00;#00ff00;#0088ff;#4400ff;#ff00ff;#ff0000" 
+          dur="3s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="25%" style="stop-color:#ffff00;stop-opacity:1">
+        <animateColor attributeName="stop-color" 
+          values="#ffff00;#00ff00;#0088ff;#4400ff;#ff00ff;#ff0000;#ff8800;#ffff00" 
+          dur="3s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" style="stop-color:#0088ff;stop-opacity:1">
+        <animateColor attributeName="stop-color" 
+          values="#0088ff;#4400ff;#ff00ff;#ff0000;#ff8800;#ffff00;#00ff00;#0088ff" 
+          dur="3s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="75%" style="stop-color:#ff00ff;stop-opacity:1">
+        <animateColor attributeName="stop-color" 
+          values="#ff00ff;#ff0000;#ff8800;#ffff00;#00ff00;#0088ff;#4400ff;#ff00ff" 
+          dur="3s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" style="stop-color:#ff8800;stop-opacity:1">
+        <animateColor attributeName="stop-color" 
+          values="#ff8800;#ffff00;#00ff00;#0088ff;#4400ff;#ff00ff;#ff0000;#ff8800" 
+          dur="3s" repeatCount="indefinite"/>
+      </stop>
+    </radialGradient>
+    
+    <!-- Glow effect filter -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Drop shadow -->
+    <filter id="dropshadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-color="rgba(0,0,0,0.3)"/>
+    </filter>
+  </defs>
+  
+  <!-- Secondary rainbow ring -->
+  <circle cx="100" cy="100" r="80" fill="none" stroke="url(#rainbowGradient)" stroke-width="10" opacity="0.8"/>
+  
+  <!-- Inner white circle with subtle shadow -->
+  <circle cx="100" cy="100" r="75" fill="white" stroke="none" filter="url(#dropshadow)"/>
+  
+  <!-- Large "J" in the center with enhanced styling -->
+  <text x="100" y="125" font-family="serif" font-size="80" font-weight="bold" 
+        text-anchor="middle" fill="black" filter="url(#dropshadow)">J</text>
+  
+  <!-- "USD" text below the J with modern styling -->
+  <text x="100" y="150" font-family="sans-serif" font-size="14" font-weight="400" 
+        text-anchor="middle" fill="black" opacity="0.8" letter-spacing="1px">USD</text>
+  
+  <!-- Decorative inner accent ring -->
+  <circle cx="100" cy="100" r="78" fill="none" stroke="black" stroke-width="0.5" opacity="0.3"/>
+</svg>

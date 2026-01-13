@@ -1,0 +1,9 @@
+<svg width="341" height="341" viewBox="0 0 341 341" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="170.5" cy="170.5" r="160.5" fill="#8590FF" stroke="#636AFC" stroke-width="20"/>
+<path d="M170.159 59V140.814L239.308 171.713L170.159 59Z" fill="white" fill-opacity="0.602"/>
+<path d="M170.159 59L101 171.713L170.159 140.814V59Z" fill="white"/>
+<path d="M170.159 224.731V280.322L239.355 184.589L170.159 224.731Z" fill="white" fill-opacity="0.602"/>
+<path d="M170.159 280.322V224.722L101 184.589L170.159 280.322Z" fill="white"/>
+<path d="M170.159 211.864L239.308 171.713L170.159 140.832V211.864Z" fill="white" fill-opacity="0.2"/>
+<path d="M101 171.713L170.159 211.864V140.832L101 171.713Z" fill="white" fill-opacity="0.602"/>
+</svg>
