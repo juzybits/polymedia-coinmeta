@@ -129,5 +129,6 @@
     { "name": "wUSDC (Bnb)", "nameOverride": "wUSDC (Bnb)", "type": "0x909cba62ce96d54de25bec9502de5ca7b4f28901747bbf96b76c2e63ec5f1cba::coin::COIN", "image": "https://imagedelivery.net/cBNDGgkrsEA-b_ixIp9SkQ/usdc.png/public" },
     { "name": "wUSDC (Sol)", "nameOverride": "wUSDC (Sol)", "type": "0xb231fcda8bbddb31f2ef02e6161444aec64a514e2c89279584ac9806ce9cf037::coin::COIN", "image": "https://imagedelivery.net/cBNDGgkrsEA-b_ixIp9SkQ/usdc.png/public" },
     { "name": "wUSDC", "nameOverride": "wUSDC", "type": "0x5d4b302506645c37ff133b98c4b50a5ae14841659738d6d733d59d0d217a93bf::coin::COIN", "image": "https://imagedelivery.net/cBNDGgkrsEA-b_ixIp9SkQ/usdc.png/public" },
-    { "name": "ZenFrogs", "type": "0x2665dc784c7ff17fddba2442b36cb8b2bbc8adfa9fe08794fd941d80ef2758ec::zen::ZEN" }
+    { "name": "ZenFrogs", "type": "0x2665dc784c7ff17fddba2442b36cb8b2bbc8adfa9fe08794fd941d80ef2758ec::zen::ZEN" },
+    { "name": "Toilet Dust", "type": "0xc5b61b1e1f7f88511c9c0c6f475f823c66cc4e2d39a49beb6777059710be8404::toilet::TOILET", "image": "https://raw.githubusercontent.com/emwaa-gund/toilet-assets/main/toiletdust_logo.png" }
 ]
